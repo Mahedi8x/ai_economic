@@ -1,11 +1,11 @@
 {
-    "as_of_date": "2026-12-03",
-    "execution_timestamp": "2026-12-03 16:13:52",
+    "as_of_date": "2026-12-04",
+    "execution_timestamp": "2026-12-04 21:46:27",
     "market_inputs": {
-        "usd_bdt_rate": 125.4,
-        "brent_crude_usd": 91.11,
-        "wheat_usd": 592.25,
-        "dxy": 104.95
+        "usd_bdt_rate": 125.5,
+        "brent_crude_usd": 91.49,
+        "wheat_usd": 583.0,
+        "dxy": 104.94
     },
     "official_anchor": {
         "latest_official_food_cpi": 7.22,
@@ -60,15 +60,15 @@
             "unit": "BDT/kg",
             "current_price": 55.8,
             "price_data_source": "Live User Input",
-            "predicted_delta_30d": 3.39,
-            "point_forecast_30d": 59.19,
-            "interval_80_lower": 55.67,
-            "interval_80_upper": 62.71,
+            "predicted_delta_30d": 3.36,
+            "point_forecast_30d": 59.16,
+            "interval_80_lower": 55.64,
+            "interval_80_upper": 62.68,
             "conformal_interval_radius_bdt": 3.52,
             "oos_evaluated_days": 1366,
             "oos_realized_coverage_pct": 75.1,
             "spike_threshold_pct": 5.0,
-            "spike_probability_pct": 63.7,
+            "spike_probability_pct": 63.1,
             "spike_risk_level": "HIGH SPIKE RISK",
             "pass_through_30d_usd": 0.851
         },

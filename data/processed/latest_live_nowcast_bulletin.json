@@ -1,8 +1,8 @@
 {
-    "as_of_date": "2026-12-13",
-    "execution_timestamp": "2026-12-13 05:28:27",
+    "as_of_date": "2026-12-14",
+    "execution_timestamp": "2026-12-14 04:46:40",
     "market_inputs": {
-        "usd_bdt_rate": 124.98,
+        "usd_bdt_rate": 124.97,
         "brent_crude_usd": NaN,
         "wheat_usd": NaN,
         "dxy": NaN

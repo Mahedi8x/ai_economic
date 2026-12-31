@@ -1,11 +1,11 @@
 {
-    "as_of_date": "2026-12-30",
-    "execution_timestamp": "2026-12-30 20:31:11",
+    "as_of_date": "2026-12-31",
+    "execution_timestamp": "2026-12-31 20:45:57",
     "market_inputs": {
         "usd_bdt_rate": 125.39,
         "brent_crude_usd": NaN,
         "wheat_usd": NaN,
-        "dxy": 106.96
+        "dxy": 107.46
     },
     "official_anchor": {
         "latest_official_food_cpi": 7.22,
